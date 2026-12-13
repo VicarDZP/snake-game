@@ -1,5 +1,11 @@
 # 🐍 贪吃蛇 Snake Game
 
+## 🎮 在线游玩地址
+
+**👉 https://vicardzp.github.io/-/ 👈**
+
+点开上面的地址就能直接玩，不用下载、不用配置环境。
+
 一个单文件网页版贪吃蛇游戏，纯 HTML + CSS + JavaScript，无需任何依赖、不用配置环境，打开 `index.html` 就能直接玩。
 
 ## 玩法
